@@ -19,7 +19,7 @@ jobs:
         id: inference
         # Requires GitHub Models to be enabled for the repository
         continue-on-error: true
-        uses: actions/ai-inference@v1
+        uses: actions/ai-inference@v3
         with:
           prompt: |
             Summarize the following GitHub issue in one paragraph:
